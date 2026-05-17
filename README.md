@@ -13,6 +13,8 @@ pnpm dev
 # or
 bun dev
 ```
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/5aa7bb54-44f3-4fdb-a533-d108f9938f0a" />
+
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
